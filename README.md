@@ -13,8 +13,8 @@ Full-stack take-home assignment for Aisel Health: a role-aware patient managemen
 **Prerequisites:** [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ```bash
-git clone <your-repo-url>
-cd Aisel
+git clone https://github.com/bogdanmalinowskii/aisel-exercise.git
+cd aisel-exercise
 docker compose up --build
 ```
 
